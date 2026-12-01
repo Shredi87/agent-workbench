@@ -1,0 +1,12 @@
+.awb-chat-question { margin: 16px 0; padding: 18px; border: 1px solid #645d51; border-radius: 12px; background: #24211d; color: #ddd8cf; font-size: 18px; line-height: 1.5; }
+.awb-chat-question p { margin: 8px 0; }
+.awb-chat-question-context, .awb-chat-question-item label, .awb-chat-question-answer { white-space: pre-wrap; overflow-wrap: anywhere; }
+.awb-chat-question-item { margin: 16px 0; }
+.awb-chat-question-item label { display: block; margin-bottom: 8px; font-weight: 600; }
+.awb-chat-question textarea { display: block; box-sizing: border-box; width: 100%; min-height: 100px; resize: vertical; padding: 12px; border: 1px solid #807565; border-radius: 8px; background: #1c1a17; color: #eee9df; font: inherit; }
+.awb-chat-question textarea::placeholder { color: #b6afa4; }
+.awb-chat-question button { display: inline-block; margin: 10px 0 0; padding: 10px 16px; border: 1px solid #918571; border-radius: 8px; background: #423b30; color: #eee9df; font: inherit; cursor: pointer; }
+.awb-chat-question small { display: block; color: #b6afa4; }
+.awb-chat-question :disabled { opacity: .6; cursor: default; }
+.awb-chat-question textarea:focus-visible, .awb-chat-question button:focus-visible { outline: 2px solid #9fb6a7; outline-offset: 2px; }
+.awb-chat-question [role="alert"] { color: #e2b1a8; }

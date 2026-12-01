@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+/.playwright-cli/
+/PLAN.md
+/GIT_PLAN.md
+/MULTI_PROJECT_PLAN.md
+/DELIVERY.md
